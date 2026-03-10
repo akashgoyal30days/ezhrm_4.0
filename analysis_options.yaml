@@ -1,0 +1,55 @@
+# This file configures the analyzer, which statically analyzes Dart code to
+# check for errors, warnings, and lints.
+#
+# The issues identified by the analyzer are surfaced in the UI of Dart-enabled
+# IDEs (https://dart.dev/tools#ides-and-editors). The analyzer can also be
+# invoked from the command line by running `flutter analyze`.
+
+# The following line activates a set of recommended lints for Flutter apps,
+# packages, and plugins designed to encourage good coding practices.
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    - avoid_unused_constructor_parameters
+    - unnecessary_null_checks
+analyzer:
+  errors:
+    unused_import: ignore
+    unused_local_variable: ignore
+    dead_code: ignore
+    use_build_context_synchronously: ignore
+    dead_null_aware_expression: ignore
+    unused_field: ignore
+    non_constant_identifier_names: ignore
+    empty_catches: ignore
+    deprecated_member_use: ignore
+    library_private_types_in_public_api: ignore
+    unused_element: ignore
+    must_be_immutable: ignore
+    camel_case_types: ignore
+    file_names: ignore
+    unnecessary_new: ignore
+    unnecessary_cast: ignore
+    unnecessary_statements: ignore
+    prefer_typing_uninitialized_variables: ignore
+    depend_on_referenced_packages: ignore
+    constant_identifier_names: ignore
+    avoid_unnecessary_containers: ignore
+    unrelated_type_equality_checks: ignore
+    prefer_interpolation_to_compose_strings: ignore
+    invalid_use_of_visible_for_testing_member: ignore
+    library_prefixes: ignore
+  # The lint rules applied to this project can be customized in the
+  # section below to disable rules from the `package:flutter_lints/flutter.yaml`
+  # included above or to enable additional rules. A list of all available lints
+  # and their documentation is published at https://dart.dev/lints.
+  #
+  # Instead of disabling a lint rule for the entire project in the
+  # section below, it can also be suppressed for a single line of code
+  # or a specific dart file by using the `// ignore: name_of_lint` and
+  # `// ignore_for_file: name_of_lint` syntax on the line or in the file
+  # producing the lint.
+
+# Additional information about this file can be found at
+# https://dart.dev/guides/language/analysis-options

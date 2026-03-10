@@ -1,0 +1,30 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "hrmapp-1573814872457",
+          "appId": "1:784136586253:android:715178f534239895228144",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "hrmapp-1573814872457",
+          "appId": "1:784136586253:ios:39cf03af193b47c4228144",
+          "uploadDebugSymbols": false,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "hrmapp-1573814872457",
+          "configurations": {
+            "android": "1:784136586253:android:715178f534239895228144",
+            "ios": "1:784136586253:ios:39cf03af193b47c4228144"
+          }
+        }
+      }
+    }
+  }
+}
